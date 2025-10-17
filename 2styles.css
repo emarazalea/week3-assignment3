@@ -1,0 +1,39 @@
+body {
+  font-family: 'Poller One', sans-serif;
+  margin: 0;
+}
+h1, h2, h3 {
+  font-family: 'Poller One', sans-serif;
+}
+.tagline {
+  font-style: italic;
+  color: #555;
+}
+.profile-img {
+  border-radius: 50%;
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+}
+a {
+  color: #1a73e8;
+}
+a:hover {
+  color: #155ab6;
+}
+a:visited {
+  color: #551a8b;
+}
+a:active {
+  color: #ff0000;
+}
+footer p {
+  margin: 0;
+  color: #777;
+}
+@media (max-width: 600px) {
+  .profile-img {
+    width: 100px;
+    height: 100px;
+  }
+}
